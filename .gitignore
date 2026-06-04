@@ -1,0 +1,7 @@
+node_modules
+.next
+.env.local
+promptforge.db
+promptforge.db-shm
+promptforge.db-wal
+next-env.d.ts
